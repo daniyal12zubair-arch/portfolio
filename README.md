@@ -8,6 +8,9 @@ It also shows two working prototypes:
 - **Rally**, a client workspace for small agencies: https://danial-zubair.vercel.app/rally/
 - **Tare**, a supplier quote comparison tool: https://danial-zubair.vercel.app/tare/
 
+And one website concept:
+- **Ejaz Books**, a 3D site for a real bookshop in Islamabad (my own concept, not the official site): https://danial-zubair.vercel.app/ejaz-books/
+
 Plain HTML, CSS and JavaScript in one file, no build step. Open `index.html` in a browser to run it locally.
 
 Find me on [LinkedIn](https://www.linkedin.com/in/danial-zubair-838071450/).
