@@ -1,16 +1,18 @@
 # Danial Zubair · Portfolio
 
-**Live:** https://danial-zubair.vercel.app
+**Live:** https://daniyal12zubair-arch.github.io/portfolio/
 
-I build things. This portfolio is a single page made with AI and finished by hand: a palette that recolours the whole site, a brand builder, a page builder, a design-system specimen, and an AI "eye" companion that follows you around the page.
+A single page that tells its story in seven parts: business, making, brands, projects, builds, agents, and what's next. Every piece on it works: a palette that recolours the whole site, a brand builder, a page builder, a small shop on four dials, and an eye that follows the cursor.
 
-It also shows two working prototypes:
+**Prototypes**
 - **Rally**, a client workspace for small agencies: https://danial-zubair.vercel.app/rally/
-- **Tare**, a supplier quote comparison tool: https://danial-zubair.vercel.app/tare/
+- **Tare**, supplier quotes compared like for like: https://danial-zubair.vercel.app/tare/
+- **Awning**, a business simulator in a small 3D town: https://danial-zubair.vercel.app/tiny-town/
 
-And one website concept:
-- **Ejaz Books**, a 3D site for a real bookshop in Islamabad (my own concept, not the official site): https://danial-zubair.vercel.app/ejaz-books/
+**Website concepts** (my own, not the official sites)
+- **Ejaz Books**, a bookshop in Islamabad: https://danial-zubair.vercel.app/ejaz-books/
+- **Hamid & Javed**, a walnut-carving workshop in Rawalpindi: https://daniyal12zubair-arch.github.io/portfolio/walnut/
 
 Plain HTML, CSS and JavaScript in one file, no build step. Open `index.html` in a browser to run it locally.
 
-Find me on [LinkedIn](https://www.linkedin.com/in/danial-zubair-838071450/).
+[LinkedIn](https://www.linkedin.com/in/danial-zubair-838071450/)
