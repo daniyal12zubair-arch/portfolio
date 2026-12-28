@@ -1,6 +1,6 @@
 # Danial Zubair · Portfolio
 
-**Live:** https://danial-zubair.vercel.app
+**Live:** https://daniyal12zubair-arch.github.io/portfolio/
 
 A single page that tells its story in seven parts: business, making, brands, projects, builds, agents, and what's next. Every piece on it works: a palette that recolours the whole site, a brand builder, a page builder, a small shop on four dials, and an eye that follows the cursor.
 
@@ -11,7 +11,7 @@ A single page that tells its story in seven parts: business, making, brands, pro
 
 **Website concepts** (my own, not the official sites)
 - **Ejaz Books**, a bookshop in Islamabad: https://danial-zubair.vercel.app/ejaz-books/
-- **Hamid & Javed**, a walnut-carving workshop in Rawalpindi: https://danial-zubair.vercel.app/walnut/
+- **Hamid & Javed**, a walnut-carving workshop in Rawalpindi: https://daniyal12zubair-arch.github.io/portfolio/walnut/
 
 Plain HTML, CSS and JavaScript in one file, no build step. Open `index.html` in a browser to run it locally.
 
