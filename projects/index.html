@@ -1793,6 +1793,17 @@ nav .logo::before{content:none}
 nav .theme-tog{width:46px;height:46px;border-radius:0}nav .theme-tog svg{transform:skewX(9deg)}
 @media (max-width:940px){nav[aria-label=Sections] a{padding:0 11px;font-size:14px}}
 
+/* content: a wall of posts, all in view, the words in the first place */
+.pw-g{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.pw-t{display:flex;flex-direction:column;justify-content:flex-end;gap:14px;padding:0 18px 6px 0}
+.pw-t h3{font:700 clamp(30px,3.6cqw,50px)/1 var(--display);letter-spacing:-.045em}.pw-t p{font-size:16px;line-height:1.5;max-width:30ch}
+.pw-g button{all:unset;display:block;width:100%;cursor:zoom-in;border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px color-mix(in srgb,var(--text) 14%,transparent);transition:transform .45s cubic-bezier(.16,1,.3,1)}
+.pw-g button img{display:block;width:100%;height:auto;aspect-ratio:4/5}
+@media (hover:hover){.pw-g button:hover{transform:translateY(-6px)}}
+.pw-g button:focus-visible{outline:3px solid var(--text);outline-offset:4px}
+@media (max-width:940px){.pw-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+@media (max-width:759px){.pw-t{grid-column:1/-1;padding:0 0 8px}.pw-t+li{grid-column:1/-1}.pw-g button{border-radius:10px}}
+@media (prefers-reduced-motion:reduce){.pw-g button{transition:none}}
 /* the journey: seven slanted doors, one per chapter */
 .jr{gap:20px;min-height:0;overflow:hidden}
 @media (hover:hover){.jr:hover{transform:none}}
@@ -2059,7 +2070,7 @@ body.s-brutal{--mt:#0e0e10;--mm:#4b4a46;--ml:#0e0e10;--mb:#fffbea}body.s-glass{-
 <div class="sm" id="side" role="navigation" aria-label="Sections"><div class="sm-in"><canvas class="sm-r" id="sideScale" aria-hidden="true"></canvas>
   <a class="sm-top sm-n" href="#top">Danial Zubair</a>
   <button class="sm-now" id="sideNow" type="button" aria-expanded="false" aria-controls="sideList">Menu<i aria-hidden="true"></i></button>
-  <ul class="sm-l" id="sideList"><li><a href="#skills" data-c="skills"><span>Business</span></a></li><li><a href="#make" data-c="make"><span>Making</span></a></li><li><a href="#design" data-c="design"><span>Brands</span></a></li><li><a href="#auto" data-c="auto"><span>Projects</span></a></li><li><a href="#builds" data-c="builds"><span>Builds</span></a><ul><li><a href="#rally"><span>Rally</span><em>App</em></a></li><li><a href="#quote"><span>Tare</span><em>App</em></a></li><li><a href="#ejaz"><span>Ejaz Books</span><em>Website</em></a></li><li><a href="#walnut"><span>Hamid &amp; Javed</span><em>Website</em></a></li><li><a href="#awning"><span>Awning</span><em>Game</em></a></li></ul></li><li><a href="#research" data-c="research"><span>Agents</span></a></li></ul>
+  <ul class="sm-l" id="sideList"><li><a href="#skills" data-c="skills"><span>Business</span></a></li><li><a href="#make" data-c="make"><span>Making</span></a></li><li><a href="#design" data-c="design"><span>Brands</span></a><ul><li><a href="#content"><span>Content</span><em>Posts</em></a></li></ul></li><li><a href="#auto" data-c="auto"><span>Projects</span></a></li><li><a href="#builds" data-c="builds"><span>Builds</span></a><ul><li><a href="#rally"><span>Rally</span><em>App</em></a></li><li><a href="#quote"><span>Tare</span><em>App</em></a></li><li><a href="#ejaz"><span>Ejaz Books</span><em>Website</em></a></li><li><a href="#walnut"><span>Hamid &amp; Javed</span><em>Website</em></a></li><li><a href="#awning"><span>Awning</span><em>Game</em></a></li></ul></li><li><a href="#research" data-c="research"><span>Agents</span></a></li></ul>
   <div class="sm-ft"><span></span><button class="theme-tog" id="themeTog" type="button" aria-label="Switch to light theme"></button></div>
 </div></div>
 
@@ -2381,6 +2392,10 @@ body.s-brutal{--mt:#0e0e10;--mm:#4b4a46;--ml:#0e0e10;--mb:#fffbea}body.s-glass{-
         </svg><div class="tr"><span>start slow</span><span>settle soft</span></div></div></div></div></div>
       </div></div>
     </div>
+  </div>
+  <!-- CONTENT -->
+  <div class="t k s12 pw" id="content" data-eye="Content">
+    <ul class="pw-g" id="postWall"><li class="pw-t"><h3>Small stories.</h3><p>Posts I write and design. One idea each, clear at a glance.</p></li><li><button type="button" data-big="../work/post-napkin-l.webp" data-cap="A rough idea on the left, the same idea finished on the right."><img src="../work/post-napkin.webp" alt="It can start on a napkin: a rough café sketch beside the finished site on a phone" width="720" height="900" loading="lazy" decoding="async"></button></li><li><button type="button" data-big="../work/post-missing-l.webp" data-cap="For anyone whose website stopped keeping up."><img src="../work/post-missing.webp" alt="A missing poster for an old website, last seen in 2019" width="720" height="900" loading="lazy" decoding="async"></button></li><li><button type="button" data-big="../work/post-coffee-l.webp" data-cap="What changes when a café gets a name, a look and a menu that match."><img src="../work/post-coffee.webp" alt="Same coffee, new story: a grey shop above, the same shop with a brand below" width="720" height="900" loading="lazy" decoding="async"></button></li><li><button type="button" data-big="../work/post-sorted-l.webp" data-cap="A messy project, laid out in a line."><img src="../work/post-sorted.webp" alt="Sorted: a tangled cable straightens into four cards, from brief to launch" width="720" height="900" loading="lazy" decoding="async"></button></li><li><button type="button" data-big="../work/post-files-l.webp" data-cap="The folder everyone has had once."><img src="../work/post-files.webp" alt="A folder of logo files that ends with one called logo.png, done" width="720" height="900" loading="lazy" decoding="async"></button></li><li><button type="button" data-big="../work/post-two-l.webp" data-cap="Small notes from people who know their customers."><img src="../work/post-two.webp" alt="Better with two: two cursors moving a plant on a website" width="720" height="900" loading="lazy" decoding="async"></button></li><li><button type="button" data-big="../work/post-list-l.webp" data-cap="The jobs that keep moving to next week."><img src="../work/post-list.webp" alt="A to-do list shared between me, you and us" width="720" height="900" loading="lazy" decoding="async"></button></li></ul>
   </div>
   <!-- PROCESS -->
   <div class="t k s12 sec" id="auto" style="--ck:var(--c4);--fk:var(--f4)"><span class="ch-n" aria-hidden="true"><u>4</u></span><div class="ch-t"><p class="ch-k">How a project runs</p><h2>Brands became projects.</h2></div><p class="ch-p">Five steps, the same every time, and a little after launch too.</p></div>
@@ -3146,6 +3161,7 @@ const palette=k=>{const m=/^gen:(\d{1,3})$/.exec(k||''),p=Object.hasOwn(PAL,k)?P
     'Websites that sell what you make.':'drag any dial and that whole site restyles.',
     'The story':'six parts, in order.',
     'Brand path':'point at a blade. six steps from a vague idea to a brand.',
+    'Content':'seven posts, one small story each.',
     'Project flow':'this runs by itself. watch a project move through it.',
     'Building things.':'current habits, one card each.',
     'Rally':'a full product, start to finish.',
@@ -3411,6 +3427,9 @@ const palette=k=>{const m=/^gen:(\d{1,3})$/.exec(k||''),p=Object.hasOwn(PAL,k)?P
     el.addEventListener('touchend',e=>{if(x===null)return;const dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;x=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.4)fn(dx<0?1:-1)},{passive:true})}
   $('#lbxClose').addEventListener('click',()=>lbx.close());
   lbx.addEventListener('click',e=>{if(e.target===lbx)lbx.close()});
+  const posts=$$('#postWall button');
+  posts.forEach((b,i)=>b.addEventListener('click',()=>{let k=i;const big=()=>{const p=posts[k];openShot({src:p.dataset.big,alt:p.firstElementChild.alt},p.dataset.cap)};
+    step=d=>{k=(k+d+posts.length)%posts.length;big()};big()}));
   $$('.gal').forEach(g=>{
     const tabs=[...g.querySelectorAll('.gal-tabs button')],imgs=[...g.querySelectorAll('.gal-view img')],
       cap=g.querySelector('.gal-cap'),url=g.querySelector('.gal-url b');
