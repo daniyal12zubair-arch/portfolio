@@ -1,0 +1,3 @@
+This page uses, unchanged apart from packing them as text or into one file:
+- LiteRT.js 2.6.0 (@litertjs/core, @litertjs/wasm-utils), Copyright Google LLC, Apache License 2.0 (LICENSE.txt)
+- MediaPipe hand landmark (lite) and palm detection (full) models, Copyright Google LLC, Apache License 2.0

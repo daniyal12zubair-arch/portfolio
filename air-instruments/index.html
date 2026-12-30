@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Air instruments</title>
+<meta name="description" content="Pinch the air, pull out a string and play it. Guitar, bass, electric, piano and drums, played with your bare hands in front of the camera."><meta name="robots" content="noindex">
+<meta property="og:title" content="Air instruments"><meta property="og:description" content="Pinch the air, pull out a string and play it. Guitar, bass, electric, piano and drums, played with your bare hands in front of the camera."><meta property="og:type" content="website"><meta property="og:url" content="https://daniyal12zubair-arch.github.io/portfolio/air-instruments/"><meta property="og:image" content="https://daniyal12zubair-arch.github.io/portfolio/air-instruments/preview.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'self' blob: data:">
+<style>
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none}
+body{color-scheme:dark;background:#101112;color:#f2f2f0;font:16px/1.3 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#stage{position:fixed;inset:0;overflow:hidden}
+video,canvas{position:absolute;inset:0;width:100%;height:100%}
+video{opacity:0;width:2px;height:2px}#pic{object-fit:cover;transform:scaleX(-1);opacity:0;transition:opacity .6s}.cam #pic{opacity:1}
+#art{touch-action:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;height:44px;border-radius:10px;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#go{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);height:56px;padding:0 26px;border-radius:14px;background:#f2f2f0;color:#101112;font-weight:600;font-size:18px;overflow:hidden;white-space:nowrap}#go i{position:absolute;inset:0;background:#8fd3a8;transform-origin:0 0;transform:scaleX(0)}#go span{position:relative}
+.made #go,.cam #go{left:auto;right:max(10px,env(safe-area-inset-right));top:calc(10px + env(safe-area-inset-top));transform:none;height:44px;padding:0 14px;font-size:15px;border-radius:10px;font-weight:500}.cam #go{background:#1d1f21d9;color:#f2f2f0}
+#tip{position:absolute;left:0;right:0;top:calc(66px + env(safe-area-inset-top));margin:0 auto;width:max-content;max-width:calc(100% - 24px);text-align:center;font-size:18px;font-weight:600;text-shadow:0 1px 6px #000,0 0 2px #000;pointer-events:none;transition:opacity .3s}#tip:empty{opacity:0}
+#foot{position:absolute;left:0;right:0;bottom:0;display:flex;gap:8px;justify-content:center;padding:0 max(8px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left));flex-wrap:wrap-reverse;pointer-events:none}#foot>*{pointer-events:auto}
+#tabs{display:flex;background:#1d1f21d9;border-radius:12px;padding:3px;flex:0 1 520px}#tabs button{flex:1 1 auto;color:#c9cbcc;font-size:15px;padding:0 4px}#tabs button[aria-pressed=true]{background:#f2f2f0;color:#101112;font-weight:600}
+#fix{display:flex;gap:6px}#fix button{height:50px;padding:0 14px;background:#1d1f21d9;color:#c9cbcc;font-size:15px;border-radius:12px}
+#more{position:absolute;left:max(10px,env(safe-area-inset-left));top:calc(10px + env(safe-area-inset-top));padding:0 14px;background:#1d1f21d9;font-size:15px;font-weight:500}
+#skip{position:absolute;left:50%;transform:translateX(-50%);bottom:84px;padding:0 20px;background:#1d1f21d9;font-size:15px}
+#panel{position:absolute;left:max(10px,env(safe-area-inset-left));top:calc(62px + env(safe-area-inset-top));width:min(340px,calc(100% - 20px));max-height:calc(100% - 150px);overflow:auto;background:#1a1c1ef2;border-radius:14px;padding:16px;display:grid;gap:16px;font-size:15px}
+#panel label,#panel .row{display:grid;gap:7px}#panel label.tick{grid-template-columns:22px 1fr;align-items:center;gap:10px;min-height:28px}#panel input[type=checkbox]{width:20px;height:20px;margin:0;accent-color:#8fd3a8}#panel input[type=range]{width:100%;height:28px;margin:0;accent-color:#8fd3a8}
+#panel select{font:inherit;color:inherit;background:#2a2d30;border:0;border-radius:9px;height:44px;padding:0 10px;width:100%}
+#fingers{display:flex;gap:4px}#fingers button{flex:1 1 auto;padding:0 2px;font-size:14px;background:#2a2d30;color:#a9adaf;border-radius:9px}#fingers button[aria-pressed=true]{background:#f2f2f0;color:#101112}
+#see div{display:grid;grid-template-columns:48px repeat(5,14px) 1fr;gap:6px;align-items:center;height:26px}#see b{font-weight:600}#see i{width:12px;height:12px;border-radius:50%;background:#3a3e41}#see i.on{background:#8fd3a8}#see i.half{background:#5d7a68}#see span,#speed{color:#b9bdbf}#speed{margin:0;font-size:14px}
+#again{background:#2a2d30}
+[hidden]{display:none!important}
+@media(max-width:700px){#tabs{flex-basis:100%}#skip{bottom:150px}}
+</style></head><body>
+<div id="stage"><video id="cam" playsinline muted autoplay></video><canvas id="pic" aria-hidden="true"></canvas><canvas id="art" aria-label="The stage. Drag to make an instrument, then swipe or tap to play it."></canvas></div>
+<div id="tip" role="status"></div><button id="go"><i></i><span>Turn on the camera</span></button>
+<button id="more" aria-expanded="false" hidden>Hands and camera</button><button id="skip" hidden>Skip this</button>
+<div id="panel" hidden><div class="row"><div id="see"></div><p id="speed"></p></div>
+<label>Camera<select id="cams"></select></label>
+<div class="row">Fingers that play<div id="fingers"></div></div>
+<label>Touch: firm to light<input id="touch" type="range" min=".6" max="1.6" step=".1"></label>
+<label>Picture: dark to bright<input id="dim" type="range" min=".2" max="1" step=".05"></label>
+<label class="tick"><input id="lines" type="checkbox">Show the lines on my hands</label>
+<label class="tick"><input id="bright" type="checkbox">Help in a dark room</label>
+<button id="again">Scan my hands again</button>
+<p style="margin:0;font-size:14px;color:#b9bdbf">The camera picture stays on your device. Inspired by a reel by Yurii Kulyzhskyi.</p></div>
+<div id="foot"><nav id="tabs" aria-label="Instrument"></nav><div id="fix"><button id="undo">Undo</button><button id="clear">Clear</button></div></div>
+<script type="module" src="app.js"></script></body></html>
