@@ -1,0 +1,8 @@
+Used unchanged apart from packing as text or into one file:
+- LiteRT.js 2.6.0 (@litertjs/core, @litertjs/wasm-utils), Copyright Google LLC, Apache License 2.0 (LICENSE.txt)
+- MediaPipe hand landmark (lite), palm detection (full) and BlazeFace short-range face detection models, Copyright Google LLC, Apache License 2.0
+- three.js, MIT License (THREE-LICENSE.txt)
+
+Gesture reader (vendor/learned.txt) and test film (film.txt): from IPN Hand / IPN HandS, G. Benitez-Garcia et al.,
+"IPN Hand: A Video Dataset and Benchmark for Real-Time Continuous Hand Gesture Recognition", ICPR 2021. CC BY 4.0,
+https://creativecommons.org/licenses/by/4.0/ . https://github.com/GibranBenitez/IPN-hand . Changes: a network trained on the hand points; the film cut, joined and the face hidden.
