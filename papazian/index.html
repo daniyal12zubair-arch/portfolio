@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Papazian: a concept by Danial Zubair</title>
+<meta name="claude:search" content="A website about Papazian, a watch shop in Attaba Square, Cairo, opened in 1903 by a man who fled on a boat. A live 3D black and rose gold openworked watch floats in an empty black void. It opens with a question, what is your watch doing, and shows which part is to blame, with a repair note to take to the counter. As you scroll the watch comes apart into every piece, opens up layer by layer and is built again. You can touch any piece, open the watch, wind it, turn off the lights, engrave a name, and pick what is wrong with your own watch to see which part is to blame.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#0a0a0b">
+<meta name="description" content="What is your watch doing? Pick an answer and see which part to check, in live 3D. A design concept, not the shop's own site.">
+<meta property="og:title" content="Papazian: a concept watch repair website">
+<meta property="og:description" content="What is your watch doing? Pick an answer and see which part to check. Concept by Danial Zubair, not an official site.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://daniyal12zubair-arch.github.io/portfolio/papazian/"><meta property="og:image" content="https://daniyal12zubair-arch.github.io/portfolio/papazian/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Instrument+Sans:wght@400;500&family=Noto+Serif+Armenian:wght@200&family=Amiri&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="look.css"></head><body>
+<div id="stage">
+  <canvas id="watch" aria-label="The watch, in 3D. Drag it to turn it, tap a piece to lift it out."></canvas>
+  <main id="words">
+    <section class="say" id="s-fix"><p class="who">Watch repair in Cairo since 1903</p><h1>What is your watch doing?</h1><div id="faults" role="group" aria-label="What is wrong with your watch"></div><p id="why">Pick one and this watch shows you where to look.</p><div class="do"><button id="take" hidden>Make a repair note</button><a href="#visit">Find the shop</a></div></section>
+    <section class="say" id="s-tools"><span id="tnum">1 of 22</span><h2 id="tname">Loupe</h2><p id="tjob"></p><div class="row"><button id="tprev">Back one</button><button id="tnext">Next one</button></div><button class="txt" id="tback">Return to the story</button></section>
+    <section class="say" id="s-sea"><b class="yr">1893</b><h2>He jumped on a boat without asking where it was going.</h2><p>Nerses Papazian had been called up by the Ottoman army. The boat took him to Alexandria.</p></section>
+    <section class="say rt" id="s-arch"><b class="yr">1903</b><h2>Ten years later he opened a shop in Cairo.</h2><p>It sits under the arcade in Attaba Square. It still has his name on it.</p></section>
+    <section class="say" id="s-tray"><h2>One watch is 344 pieces.</h2><p>His grandson Ashod runs the shop now. He still keeps spare parts from his grandfather’s time.</p><p class="hint">Touch any piece to see what it does</p><button class="txt" id="look">See his tools</button></section>
+    <section class="say" id="s-in"><h2>Open it up.</h2></section>
+    <section class="say" id="s-layers"><h2>Every layer has one job.</h2><p>The spring pushes. The wheels pass it on. The heart keeps it steady, and the hands tell you the time.</p></section>
+    <section class="say" id="s-red"><b class="yr">1952</b><h2>Egypt changed, and so did the customers.</h2><p>King Farouk’s family had brought their watches here. After the revolution, the new officers did.</p></section>
+    <section class="say" id="s-weight"><h2>It winds itself when you move.</h2><p>The gold weight swings each time you lift your arm, and that fills the spring.</p></section>
+    <section class="say" id="s-wheels"><h2>One wheel turns the next.</h2><p>More than twenty-five watchmakers once worked around this square. Papazian is still open.</p></section>
+    <section class="say" id="s-ruby"><h2>Rubies go where metal would wear out.</h2><p>Each one holds the end of a wheel, so it can turn for decades.</p></section>
+    <section class="say rt" id="s-heart"><h2>One customer came back after thirty years.</h2><p>He left a gold watch here in the 1950s, and returned for it about thirty years later.</p></section>
+    <section class="say" id="s-night"><h2>You can read it in the dark.</h2></section>
+    <section class="say" id="s-now"><h2>Running again.</h2><p id="cairo">It keeps Cairo time.</p></section>
+  </main>
+  <div id="bench" role="group" aria-label="Things to do with the watch">
+    <label id="apart"><span>Open</span><input id="pull" type="range" min="0" max="100" value="0"></label>
+    <button id="wind">Hold to wind</button><button id="dark" aria-pressed="false">Lights off</button><button id="name" aria-expanded="false">Engrave</button>
+    <form id="engrave" hidden><label for="who">Engraved on the back</label><input id="who" maxlength="22" placeholder="For Baba, 1978" autocomplete="off"><button type="submit">Done</button></form>
+  </div>
+  <aside id="card" hidden><button id="shut" aria-label="Put the piece back">×</button><h3></h3><p></p></aside>
+  <aside id="note" hidden aria-label="Repair note"><svg class="mk" viewBox="0 0 84 120" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M42 28C19 28 5 42 5 60s14 32 37 32 37-14 37-32S65 28 42 28Zm0 2.6c16 0 27.500 12 27.500 29.400S58 89.400 42 89.400 14.500 77.400 14.500 60 26 30.600 42 30.600Z"/><path fill="currentColor" d="M30 3h24v2.200l-8.600 1.300v107l8.600 1.300V117H30v-2.200l8.600-1.300v-107L30 5.200Z"/><circle cx="42" cy="60" r="7.400" fill="#d3122f"/></svg><h3>Repair note</h3><dl><dt>Whose watch</dt><dd><input id="nwho" maxlength="26" placeholder="Your name" autocomplete="off" aria-label="Your name"></dd><dt>What it does</dt><dd id="nwhat"></dd><dt>Where to look</dt><dd id="nwhere"></dd><dt>Written</dt><dd id="nday"></dd></dl><p>Show this at the counter in Attaba Square. Only the watchmaker can say for sure.</p><div class="row"><button id="ncopy">Copy the note</button><button id="nshut">Close</button></div></aside>
+</div>
+<header><a href="#top" id="logo" aria-label="Papazian, back to the start"><svg class="mk" viewBox="0 0 84 120" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M42 28C19 28 5 42 5 60s14 32 37 32 37-14 37-32S65 28 42 28Zm0 2.6c16 0 27.500 12 27.500 29.400S58 89.400 42 89.400 14.500 77.400 14.500 60 26 30.600 42 30.600Z"/><path fill="currentColor" d="M30 3h24v2.200l-8.600 1.300v107l8.600 1.300V117H30v-2.200l8.600-1.300v-107L30 5.200Z"/><circle cx="42" cy="60" r="7.400" fill="#d3122f"/></svg><span>PAPAZIAN<small>Concept by Danial Zubair</small></span></a><nav><a href="#top" data-u="0.2">Story</a><a href="#top" data-u="-0.9">Repairs</a><a href="#shop">The shop</a><a href="#visit">Visit</a><button id="sound" aria-pressed="false">Sound off</button></nav></header>
+<p id="more">Scroll to see what is inside</p>
+<div id="road"></div>
+<div id="after">
+  <section id="shop"><h2>Under the arcade in Attaba Square.</h2><p>Walk past the street sellers and look for the old wooden window.</p></section>
+  <section id="walls"><div class="pic"><img src="clocks.webp" alt="Old pendulum and cuckoo clocks on a sunlit stone wall" loading="lazy" width="2240" height="1260"></div><dl><div><dt>On the walls</dt><dd>Pendulum and cuckoo clocks, some from the 1800s. A few are waiting for their owners. The rarest are not for sale.</dd></div><div><dt>In the window</dt><dd>Pocket watches, old bracelets, wooden frames, and adverts that turned yellow long ago.</dd></div><div><dt>Behind his chair</dt><dd>Two black and white portraits, his grandfather and his father.</dd></div></dl></section>
+  <section id="family"><h2>Grandfather, father and son.</h2><ol>
+    <li><b>Nerses</b><i>1903 to the 1940s</i><p>Everyone called him Francis. He opened the shop and died young.</p></li>
+    <li><b>Sarkis</b><i>From the 1940s</i><p>He was about eighteen when it became his. His brothers went to America, Canada and Switzerland. He stayed at the counter.</p></li>
+    <li><b>Ashod</b><i>Today</i><p>He compares the work to composing music, and says it is hard on the eyes and on the mind.</p></li></ol></section>
+  <section id="people"><h2>Film stars brought their watches here.</h2><ul><li><b>Youssef Wahbi, Fouad <span class="nb">el-Mohandes</span>, Ahmed Zaki</b><p>Great names of Egyptian film. Zaki came with two bodyguards.</p></li><li><b>Talaat Farghaly</b><p>A customer since 1965. He calls Ashod “very reliable”.</p></li><li><b>Ahmed el-Melegy, printer</b><p>In 1984 he bought a clock for his wedding. Now he has more than thirty-five.</p></li></ul></section>
+  <section id="visit"><h2>Bring the one that stopped.</h2><p>Papazian, under the arcade in Attaba Square, Cairo</p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Papazian+watches+Attaba+Square+Cairo">Open the map</a><a class="btn two" href="#top" data-u="-0.9">Write a repair note first</a>
+    <div class="names"><svg class="mk" viewBox="0 0 84 120" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M42 28C19 28 5 42 5 60s14 32 37 32 37-14 37-32S65 28 42 28Zm0 2.6c16 0 27.500 12 27.500 29.400S58 89.400 42 89.400 14.500 77.400 14.500 60 26 30.600 42 30.600Z"/><path fill="currentColor" d="M30 3h24v2.200l-8.600 1.300v107l8.600 1.300V117H30v-2.200l8.600-1.300v-107L30 5.200Z"/><circle cx="42" cy="60" r="7.400" fill="#d3122f"/></svg><span>Papazian</span><span lang="hy">Փափազեան</span><span lang="ar" dir="rtl">بابازيان</span></div>
+    <footer><p>This is a design concept by <a href="https://daniyal12zubair-arch.github.io/portfolio/">Danial Zubair</a>. It isn’t the shop’s own website, and the watch is our own design, not one they sell.</p><p>The story comes from reports by <a href="https://www.africanews.com/2021/03/13/time-stands-still-at-historic-cairo-watch-shop">Africanews and AFP</a>, <a href="https://thenationalnews.com/mena/egypt/time-stands-still-for-this-egyptian-watchmaker-in-pictures-1.1177524">The National</a> and <a href="https://scoopempire.com/inside-francis-papazian/">Scoop Empire</a>.</p></footer></section>
+</div>
+<script type="module" src="show.js"></script></body></html>

@@ -12,6 +12,7 @@ A single page that tells its story in seven parts: business, making, brands, pro
 **Website concepts** (my own, not the official sites)
 - **Ejaz Books**, a bookshop in Islamabad: https://danial-zubair.vercel.app/ejaz-books/
 - **Hamid & Javed**, a walnut-carving workshop in Rawalpindi: https://daniyal12zubair-arch.github.io/portfolio/walnut/
+- **Papazian**, a watch repair shop in Cairo, open since 1903: https://daniyal12zubair-arch.github.io/portfolio/papazian/
 
 Plain HTML, CSS and JavaScript in one file, no build step. Open `index.html` in a browser to run it locally.
 
