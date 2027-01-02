@@ -1,0 +1,20 @@
+Used unchanged apart from packing as text or into one file:
+- LiteRT.js 2.6.0 (@litertjs/core, @litertjs/wasm-utils), Copyright Google LLC, Apache License 2.0 (LICENSE.txt)
+- MediaPipe hand landmark (lite), palm detection (full) and BlazeFace short-range face detection models, Copyright Google LLC, Apache License 2.0
+- three.js, MIT License (THREE-LICENSE.txt)
+
+Gesture readers (vendor/learned.txt, vendor/learned2.txt), the hand-or-not check (hand.json), the recorded moves inside the AI (cells.json) and test film (film.txt): from IPN Hand / IPN HandS, G. Benitez-Garcia et al.,
+"IPN Hand: A Video Dataset and Benchmark for Real-Time Continuous Hand Gesture Recognition", ICPR 2021. CC BY 4.0,
+https://creativecommons.org/licenses/by/4.0/ . https://github.com/GibranBenitez/IPN-hand . Changes: networks trained on the hand points; the moves kept as points only; the film cut, joined and the face hidden.
+
+Finger reading was fitted on 500 photos sampled from Rock Paper Scissors by Laurence Moroney, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Only the resulting numbers are included.
+
+The hand sign network (shape.js) was trained on hand points from:
+- ASLNow! fingerspelling, sid220, MIT License (https://huggingface.co/datasets/sid220/asl-now-fingerspelling)
+- CN Gesture Recognition, QUT Code Network, MIT License (https://huggingface.co/datasets/CNGR/CN_Gesture_Recognition)
+- Rock Paper Scissors, Laurence Moroney, CC BY 4.0
+- Egocentric XR Hand Gestures, travis-moore, CC BY 4.0 (https://huggingface.co/datasets/travis-moore/egocentric-xr-hand-gestures)
+The trained numbers are included, and 21 example hands (poses.json): one set of hand points per sign, scaled and turned, taken from the ASLNow!, CN Gesture Recognition, Egocentric XR and Rock Paper Scissors sets above. No pictures from these sets are included.
+
+Coastlines (land.png) drawn from Natural Earth data, public domain, by way of world-atlas, Copyright 2013-2019 Michael Bostock, ISC License.
+The typefaces are Funnel Display and Funnel Sans, SIL Open Font License 1.1, loaded from Google Fonts.
